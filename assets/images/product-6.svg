@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 350" width="200" height="350">
+  <defs>
+    <linearGradient id="b6body" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#c8e6c9"/>
+      <stop offset="100%" style="stop-color:#a5d6a7"/>
+    </linearGradient>
+    <linearGradient id="b6label" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#2e7d32"/>
+      <stop offset="100%" style="stop-color:#1b5e20"/>
+    </linearGradient>
+  </defs>
+  <!-- Shadow -->
+  <ellipse cx="100" cy="342" rx="55" ry="7" fill="rgba(0,0,0,0.12)"/>
+  <!-- Bottle body (rounded, dishwashing style) -->
+  <ellipse cx="100" cy="210" rx="72" ry="120" fill="url(#b6body)"/>
+  <!-- Bottle neck -->
+  <rect x="75" y="78" width="50" height="40" rx="6" fill="#66bb6a"/>
+  <!-- Flip cap body -->
+  <rect x="70" y="55" width="60" height="28" rx="6" fill="#388e3c"/>
+  <!-- Flip cap nozzle -->
+  <ellipse cx="100" cy="52" rx="12" ry="8" fill="#2e7d32"/>
+  <rect x="93" y="38" width="14" height="18" rx="6" fill="#2e7d32"/>
+  <!-- Nozzle tip -->
+  <ellipse cx="100" cy="36" rx="7" ry="5" fill="#1b5e20"/>
+  <!-- Label -->
+  <rect x="38" y="148" width="124" height="130" rx="10" fill="url(#b6label)"/>
+  <!-- Lime circle decoration -->
+  <circle cx="100" cy="170" r="18" fill="#aed581" opacity="0.4"/>
+  <text x="100" y="175" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#c5e1a5">🍋</text>
+  <!-- Logo text -->
+  <text x="100" y="204" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="900" fill="#fff">RELY ON</text>
+  <text x="100" y="216" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" letter-spacing="2" fill="#c8e6c9">ESSENTIALS</text>
+  <!-- Divider -->
+  <line x1="48" y1="222" x2="152" y2="222" stroke="rgba(255,255,255,0.3)" stroke-width="1"/>
+  <!-- Product name -->
+  <text x="100" y="238" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#dcedc8">Natural Dishwashing</text>
+  <text x="100" y="250" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#dcedc8">Liquid</text>
+  <text x="100" y="265" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="700" fill="#ffeb3b">Lime</text>
+  <!-- Volume badge -->
+  <rect x="73" y="273" width="54" height="18" rx="9" fill="rgba(255,255,255,0.2)"/>
+  <text x="100" y="286" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="700" fill="#fff">750 ml</text>
+  <!-- Highlight sheen -->
+  <ellipse cx="72" cy="200" rx="16" ry="50" fill="rgba(255,255,255,0.2)" transform="rotate(-15,72,200)"/>
+</svg>

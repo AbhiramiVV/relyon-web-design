@@ -1,0 +1,218 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 560" width="360" height="560">
+  <defs>
+    <!-- Main bottle body – deep steel blue -->
+    <linearGradient id="bottleBody" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%"   style="stop-color:#1e4c7a"/>
+      <stop offset="30%"  style="stop-color:#2a6496"/>
+      <stop offset="55%"  style="stop-color:#3178b0"/>
+      <stop offset="75%"  style="stop-color:#2568a0"/>
+      <stop offset="100%" style="stop-color:#1a3d6a"/>
+    </linearGradient>
+    <!-- Bottle bottom curve -->
+    <linearGradient id="bottleBot" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%"   style="stop-color:#2a6496"/>
+      <stop offset="100%" style="stop-color:#0f2840"/>
+    </linearGradient>
+    <!-- Handle -->
+    <linearGradient id="handle" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%"   style="stop-color:#1a4060"/>
+      <stop offset="50%"  style="stop-color:#2568a0"/>
+      <stop offset="100%" style="stop-color:#1a4060"/>
+    </linearGradient>
+    <!-- Pink cap -->
+    <linearGradient id="capGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%"   style="stop-color:#f48aaa"/>
+      <stop offset="40%"  style="stop-color:#e8587a"/>
+      <stop offset="100%" style="stop-color:#c73460"/>
+    </linearGradient>
+    <!-- Neck ring -->
+    <linearGradient id="neckGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%"   style="stop-color:#3590c8"/>
+      <stop offset="100%" style="stop-color:#1a5080"/>
+    </linearGradient>
+    <!-- Label -->
+    <linearGradient id="labelGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%"   style="stop-color:#dceeff"/>
+      <stop offset="100%" style="stop-color:#c0deff"/>
+    </linearGradient>
+    <!-- Bottle sheen left -->
+    <linearGradient id="sheenL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%"   style="stop-color:rgba(255,255,255,0.28)"/>
+      <stop offset="100%" style="stop-color:rgba(255,255,255,0)"/>
+    </linearGradient>
+    <!-- Bottle sheen right -->
+    <linearGradient id="sheenR" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%"   style="stop-color:rgba(255,255,255,0)"/>
+      <stop offset="100%" style="stop-color:rgba(255,255,255,0.1)"/>
+    </linearGradient>
+    <!-- Towel -->
+    <linearGradient id="towelGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%"   style="stop-color:#f0f8ff"/>
+      <stop offset="100%" style="stop-color:#d8eeff"/>
+    </linearGradient>
+    <filter id="dropShadow">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="rgba(0,40,80,0.4)"/>
+    </filter>
+    <filter id="glow">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="2" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- ===== TOWELS (base) ===== -->
+  <!-- Bottom towel (largest) -->
+  <rect x="60" y="456" width="240" height="26" rx="8" fill="url(#towelGrad)" stroke="#c0d8f0" stroke-width="0.5"/>
+  <!-- Towel weave lines -->
+  <line x1="70" y1="460" x2="70" y2="478" stroke="rgba(180,210,240,0.6)" stroke-width="1"/>
+  <line x1="85" y1="460" x2="85" y2="478" stroke="rgba(180,210,240,0.6)" stroke-width="1"/>
+  <line x1="100" y1="460" x2="100" y2="478" stroke="rgba(180,210,240,0.6)" stroke-width="1"/>
+  <line x1="115" y1="460" x2="115" y2="478" stroke="rgba(180,210,240,0.6)" stroke-width="1"/>
+  <line x1="130" y1="460" x2="130" y2="478" stroke="rgba(180,210,240,0.6)" stroke-width="1"/>
+  <line x1="145" y1="460" x2="145" y2="478" stroke="rgba(180,210,240,0.6)" stroke-width="1"/>
+  <line x1="160" y1="460" x2="160" y2="478" stroke="rgba(180,210,240,0.6)" stroke-width="1"/>
+  <line x1="175" y1="460" x2="175" y2="478" stroke="rgba(180,210,240,0.6)" stroke-width="1"/>
+  <line x1="190" y1="460" x2="190" y2="478" stroke="rgba(180,210,240,0.6)" stroke-width="1"/>
+  <line x1="205" y1="460" x2="205" y2="478" stroke="rgba(180,210,240,0.6)" stroke-width="1"/>
+  <line x1="220" y1="460" x2="220" y2="478" stroke="rgba(180,210,240,0.6)" stroke-width="1"/>
+  <line x1="235" y1="460" x2="235" y2="478" stroke="rgba(180,210,240,0.6)" stroke-width="1"/>
+  <line x1="250" y1="460" x2="250" y2="478" stroke="rgba(180,210,240,0.6)" stroke-width="1"/>
+  <line x1="265" y1="460" x2="265" y2="478" stroke="rgba(180,210,240,0.6)" stroke-width="1"/>
+  <line x1="280" y1="460" x2="280" y2="478" stroke="rgba(180,210,240,0.6)" stroke-width="1"/>
+  <!-- Middle towel -->
+  <rect x="76" y="436" width="210" height="26" rx="7" fill="#e8f4ff" stroke="#bcd4ee" stroke-width="0.5"/>
+  <line x1="90" y1="440" x2="90" y2="458" stroke="rgba(180,210,240,0.5)" stroke-width="1"/>
+  <line x1="110" y1="440" x2="110" y2="458" stroke="rgba(180,210,240,0.5)" stroke-width="1"/>
+  <line x1="130" y1="440" x2="130" y2="458" stroke="rgba(180,210,240,0.5)" stroke-width="1"/>
+  <line x1="150" y1="440" x2="150" y2="458" stroke="rgba(180,210,240,0.5)" stroke-width="1"/>
+  <line x1="170" y1="440" x2="170" y2="458" stroke="rgba(180,210,240,0.5)" stroke-width="1"/>
+  <line x1="190" y1="440" x2="190" y2="458" stroke="rgba(180,210,240,0.5)" stroke-width="1"/>
+  <line x1="210" y1="440" x2="210" y2="458" stroke="rgba(180,210,240,0.5)" stroke-width="1"/>
+  <line x1="230" y1="440" x2="230" y2="458" stroke="rgba(180,210,240,0.5)" stroke-width="1"/>
+  <line x1="250" y1="440" x2="250" y2="458" stroke="rgba(180,210,240,0.5)" stroke-width="1"/>
+  <line x1="270" y1="440" x2="270" y2="458" stroke="rgba(180,210,240,0.5)" stroke-width="1"/>
+  <!-- Top towel (smallest) -->
+  <rect x="96" y="418" width="172" height="24" rx="6" fill="#f5faff" stroke="#b8d0e8" stroke-width="0.5"/>
+  <line x1="115" y1="422" x2="115" y2="438" stroke="rgba(180,210,240,0.5)" stroke-width="1"/>
+  <line x1="135" y1="422" x2="135" y2="438" stroke="rgba(180,210,240,0.5)" stroke-width="1"/>
+  <line x1="155" y1="422" x2="155" y2="438" stroke="rgba(180,210,240,0.5)" stroke-width="1"/>
+  <line x1="175" y1="422" x2="175" y2="438" stroke="rgba(180,210,240,0.5)" stroke-width="1"/>
+  <line x1="195" y1="422" x2="195" y2="438" stroke="rgba(180,210,240,0.5)" stroke-width="1"/>
+  <line x1="215" y1="422" x2="215" y2="438" stroke="rgba(180,210,240,0.5)" stroke-width="1"/>
+  <line x1="235" y1="422" x2="235" y2="438" stroke="rgba(180,210,240,0.5)" stroke-width="1"/>
+  <line x1="255" y1="422" x2="255" y2="438" stroke="rgba(180,210,240,0.5)" stroke-width="1"/>
+
+  <!-- ===== MAIN BOTTLE BODY ===== -->
+  <g filter="url(#dropShadow)">
+    <!-- Handle hole (negative space) -->
+    <path d="M 250 145 Q 296 145 296 185 Q 296 230 250 230" stroke="#1a3d6a" stroke-width="22" fill="none" stroke-linecap="round"/>
+
+    <!-- Bottle main body path -->
+    <path d="
+      M 92 120
+      L 92 400
+      Q 92 432 180 432
+      Q 268 432 268 400
+      L 268 120
+      Q 262 98 220 92
+      Q 180 88 140 92
+      Q 98 98 92 120
+      Z
+    " fill="url(#bottleBody)"/>
+
+    <!-- Bottom cap curve -->
+    <ellipse cx="180" cy="408" rx="88" ry="22" fill="url(#bottleBot)"/>
+  </g>
+
+  <!-- ===== HANDLE ===== -->
+  <path d="M 250 152 Q 288 152 288 192 Q 288 232 250 232" stroke="url(#handle)" stroke-width="26" fill="none" stroke-linecap="round"/>
+  <path d="M 250 152 Q 288 152 288 192 Q 288 232 250 232" stroke="rgba(255,255,255,0.12)" stroke-width="10" fill="none" stroke-linecap="round"/>
+
+  <!-- ===== NECK ===== -->
+  <rect x="140" y="70" width="80" height="56" rx="10" fill="url(#neckGrad)"/>
+  <rect x="140" y="68" width="80" height="12" rx="6" fill="#3a9ad0"/>
+
+  <!-- ===== PINK CAP ===== -->
+  <!-- Cap base ring -->
+  <ellipse cx="180" cy="70" rx="46" ry="14" fill="#d0446a"/>
+  <!-- Cap body -->
+  <rect x="134" y="28" width="92" height="46" rx="10" fill="url(#capGrad)"/>
+  <!-- Cap dome top -->
+  <ellipse cx="180" cy="28" rx="46" ry="14" fill="#f8a0c0"/>
+  <!-- Cap highlight -->
+  <ellipse cx="162" cy="32" rx="18" ry="6" fill="rgba(255,255,255,0.35)" transform="rotate(-15,162,32)"/>
+
+  <!-- ===== LABEL PANEL ===== -->
+  <rect x="104" y="188" width="152" height="188" rx="14" fill="url(#labelGrad)"/>
+  <rect x="108" y="192" width="144" height="180" rx="11" fill="none" stroke="rgba(40,100,200,0.3)" stroke-width="1.5"/>
+
+  <!-- Rose / flower decoration on label -->
+  <!-- Large rose center -->
+  <circle cx="180" cy="348" r="32" fill="#f4d0d8" opacity="0.9"/>
+  <circle cx="180" cy="348" r="22" fill="#eaa8b8"/>
+  <circle cx="180" cy="348" r="14" fill="#e07090"/>
+  <circle cx="180" cy="348" r="8"  fill="#c84870"/>
+  <!-- Petals -->
+  <ellipse cx="180" cy="318" rx="10" ry="16" fill="#f4d0d8" opacity="0.8"/>
+  <ellipse cx="180" cy="378" rx="10" ry="16" fill="#f4d0d8" opacity="0.8"/>
+  <ellipse cx="150" cy="348" rx="16" ry="10" fill="#f4d0d8" opacity="0.8"/>
+  <ellipse cx="210" cy="348" rx="16" ry="10" fill="#f4d0d8" opacity="0.8"/>
+  <ellipse cx="158" cy="326" rx="9" ry="15" fill="#f0c8d4" opacity="0.7" transform="rotate(45,158,326)"/>
+  <ellipse cx="202" cy="326" rx="9" ry="15" fill="#f0c8d4" opacity="0.7" transform="rotate(-45,202,326)"/>
+  <ellipse cx="158" cy="370" rx="9" ry="15" fill="#f0c8d4" opacity="0.7" transform="rotate(-45,158,370)"/>
+  <ellipse cx="202" cy="370" rx="9" ry="15" fill="#f0c8d4" opacity="0.7" transform="rotate(45,202,370)"/>
+
+  <!-- Shield / Protect badge -->
+  <path d="M 180 206 L 202 218 L 202 240 Q 202 256 180 264 Q 158 256 158 240 L 158 218 Z" fill="rgba(20,70,140,0.85)"/>
+  <path d="M 180 210 L 198 220 L 198 238 Q 198 252 180 259 Q 162 252 162 238 L 162 220 Z" fill="rgba(30,90,180,0.7)"/>
+  <text x="180" y="228" text-anchor="middle" font-family="Arial,sans-serif" font-size="7" font-weight="700" fill="#fff" letter-spacing="0.5">fabric</text>
+  <text x="180" y="238" text-anchor="middle" font-family="Arial,sans-serif" font-size="8" font-weight="900" fill="#f0e060" letter-spacing="1">PROTECT</text>
+
+  <!-- RELY ON brand on label -->
+  <text x="180" y="280" text-anchor="middle" font-family="'Arial Black',Impact,sans-serif" font-size="20" font-weight="900" fill="#1a3a7a" letter-spacing="0">RELY ON</text>
+  <text x="180" y="291" text-anchor="middle" font-family="Arial,sans-serif" font-size="6" letter-spacing="3" fill="#3060a0">ESSENTIALS</text>
+
+  <!-- Divider -->
+  <line x1="116" y1="296" x2="244" y2="296" stroke="rgba(40,80,160,0.35)" stroke-width="0.8"/>
+
+  <!-- "april fresh" italic text -->
+  <text x="180" y="312" text-anchor="middle" font-family="Georgia,serif" font-size="10" font-style="italic" fill="#5080c0">april fresh</text>
+  <text x="180" y="324" text-anchor="middle" font-family="Georgia,serif" font-size="8" font-style="italic" fill="#8090c0">Fraîcheur d'avril</text>
+
+  <!-- Volume / specs bar at bottom of label -->
+  <rect x="108" y="358" width="144" height="18" rx="4" fill="rgba(20,60,140,0.85)"/>
+  <text x="180" y="371" text-anchor="middle" font-family="Arial,sans-serif" font-size="9" font-weight="700" fill="#fff" letter-spacing="1">60 LOADS · 1.47 L</text>
+
+  <!-- ===== SHEEN HIGHLIGHTS on bottle ===== -->
+  <!-- Left sheen strip -->
+  <path d="M 92 130 L 92 380 Q 96 412 110 428 L 124 428 L 122 130 Z" fill="url(#sheenL)" rx="6"/>
+  <!-- Right edge sheen -->
+  <path d="M 268 160 L 268 380 Q 260 420 250 432 L 258 432 Q 268 408 268 380 Z" fill="url(#sheenR)"/>
+
+  <!-- ===== WATER SPARKLES around bottle ===== -->
+  <!-- Sparkle 1 -->
+  <g transform="translate(72,220)">
+    <path d="M0,-10 L1.8,-1.8 L10,0 L1.8,1.8 L0,10 L-1.8,1.8 L-10,0 L-1.8,-1.8 Z" fill="#8dd8ff" opacity="0.85"/>
+    <path d="M0,-5 L0.8,-0.8 L5,0 L0.8,0.8 L0,5 L-0.8,0.8 L-5,0 L-0.8,-0.8 Z" fill="#fff" opacity="0.9"/>
+  </g>
+  <!-- Sparkle 2 -->
+  <g transform="translate(300,180)">
+    <path d="M0,-8 L1.5,-1.5 L8,0 L1.5,1.5 L0,8 L-1.5,1.5 L-8,0 L-1.5,-1.5 Z" fill="#a0e8ff" opacity="0.75"/>
+    <path d="M0,-4 L0.7,-0.7 L4,0 L0.7,0.7 L0,4 L-0.7,0.7 L-4,0 L-0.7,-0.7 Z" fill="#fff" opacity="0.85"/>
+  </g>
+  <!-- Sparkle 3 -->
+  <g transform="translate(55,340)">
+    <path d="M0,-7 L1.2,-1.2 L7,0 L1.2,1.2 L0,7 L-1.2,1.2 L-7,0 L-1.2,-1.2 Z" fill="#8dd8ff" opacity="0.7"/>
+  </g>
+  <!-- Sparkle 4 -->
+  <g transform="translate(316,310)">
+    <path d="M0,-9 L1.6,-1.6 L9,0 L1.6,1.6 L0,9 L-1.6,1.6 L-9,0 L-1.6,-1.6 Z" fill="#b0f0ff" opacity="0.65"/>
+  </g>
+
+  <!-- Water drops -->
+  <ellipse cx="58" cy="290" rx="5" ry="8" fill="rgba(100,200,255,0.55)" transform="rotate(-15,58,290)"/>
+  <ellipse cx="310" cy="250" rx="4" ry="7" fill="rgba(100,200,255,0.45)" transform="rotate(10,310,250)"/>
+  <ellipse cx="46" cy="390" rx="3" ry="5" fill="rgba(100,200,255,0.4)" transform="rotate(5,46,390)"/>
+
+  <!-- Ground shadow under towels -->
+  <ellipse cx="180" cy="490" rx="110" ry="10" fill="rgba(0,40,80,0.22)"/>
+</svg>

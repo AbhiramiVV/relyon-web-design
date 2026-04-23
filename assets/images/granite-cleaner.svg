@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 340" width="180" height="340">
+  <defs>
+    <linearGradient id="gcBody" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a1a"/>
+      <stop offset="50%" style="stop-color:#111111"/>
+      <stop offset="100%" style="stop-color:#0a0a0a"/>
+    </linearGradient>
+    <linearGradient id="gcLabel" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#c8a850"/>
+      <stop offset="100%" style="stop-color:#a07830"/>
+    </linearGradient>
+    <linearGradient id="gcSheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:rgba(255,255,255,0.15)"/>
+      <stop offset="40%" style="stop-color:rgba(255,255,255,0.05)"/>
+      <stop offset="100%" style="stop-color:rgba(255,255,255,0)"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Shadow -->
+  <ellipse cx="90" cy="332" rx="60" ry="7" fill="rgba(0,0,0,0.25)"/>
+
+  <!-- Pump tube -->
+  <rect x="84" y="42" width="10" height="70" rx="5" fill="#333"/>
+  <!-- Pump nozzle -->
+  <rect x="94" y="36" width="38" height="10" rx="5" fill="#2a2a2a"/>
+  <ellipse cx="132" cy="41" rx="6" ry="6" fill="#1a1a1a"/>
+  <!-- Pump head -->
+  <ellipse cx="89" cy="42" rx="20" ry="10" fill="#2a2a2a"/>
+  <ellipse cx="89" cy="42" rx="16" ry="7" fill="#333"/>
+
+  <!-- Bottle shoulder -->
+  <path d="M 30 110 Q 28 98 90 95 Q 152 98 150 110 L 150 125 Q 90 128 30 125 Z" fill="#1a1a1a"/>
+
+  <!-- Bottle body (tall rectangular with rounded bottom) -->
+  <rect x="28" y="118" width="124" height="200" rx="6" fill="url(#gcBody)"/>
+  <!-- Bottom round -->
+  <path d="M 28 298 Q 28 328 90 328 Q 152 328 152 298 L 152 315 Q 152 325 90 325 Q 28 325 28 315 Z" fill="#0a0a0a"/>
+
+  <!-- Gold band top -->
+  <rect x="28" y="118" width="124" height="18" rx="4" fill="url(#gcLabel)"/>
+
+  <!-- Main label -->
+  <rect x="34" y="158" width="112" height="140" rx="6" fill="url(#gcLabel)" opacity="0.2"/>
+  <rect x="34" y="158" width="112" height="140" rx="6" fill="none" stroke="url(#gcLabel)" stroke-width="1.5"/>
+
+  <!-- Diamond accent -->
+  <polygon points="90,170 104,186 90,202 76,186" fill="none" stroke="#c8a850" stroke-width="1.5" opacity="0.7"/>
+  <polygon points="90,176 100,186 90,196 80,186" fill="rgba(200,168,80,0.15)"/>
+
+  <!-- RELY ON logo -->
+  <text x="90" y="218" text-anchor="middle" font-family="Georgia, serif" font-size="14" font-weight="700" fill="#c8a850" letter-spacing="2">RELY ON</text>
+  <text x="90" y="230" text-anchor="middle" font-family="Arial, sans-serif" font-size="6" letter-spacing="3" fill="#a07830">ESSENTIALS</text>
+  <line x1="44" y1="235" x2="136" y2="235" stroke="#c8a850" stroke-width="0.8" opacity="0.5"/>
+
+  <!-- Product name -->
+  <text x="90" y="252" text-anchor="middle" font-family="Georgia, serif" font-size="13" font-weight="700" fill="#c8a850">GRANITE</text>
+  <text x="90" y="267" text-anchor="middle" font-family="Georgia, serif" font-size="13" font-weight="700" fill="#c8a850">CLEANER</text>
+
+  <line x1="44" y1="273" x2="136" y2="273" stroke="#c8a850" stroke-width="0.8" opacity="0.5"/>
+
+  <text x="90" y="287" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#a07830" letter-spacing="1">FLOOR CARE</text>
+
+  <!-- Volume -->
+  <rect x="60" y="292" width="60" height="16" rx="8" fill="rgba(200,168,80,0.2)"/>
+  <text x="90" y="304" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="700" fill="#c8a850">1 LITRE</text>
+
+  <!-- Sheen -->
+  <rect x="28" y="118" width="30" height="210" rx="6" fill="url(#gcSheen)"/>
+
+  <!-- Gold bottom band -->
+  <rect x="28" y="308" width="124" height="10" rx="4" fill="rgba(200,168,80,0.3)"/>
+</svg>

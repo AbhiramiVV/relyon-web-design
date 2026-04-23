@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 300" width="160" height="300">
+  <defs>
+    <linearGradient id="spBody" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f5f5f5"/>
+      <stop offset="100%" style="stop-color:#e0e0e0"/>
+    </linearGradient>
+    <linearGradient id="spLabel" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#00897b"/>
+      <stop offset="100%" style="stop-color:#00695c"/>
+    </linearGradient>
+  </defs>
+  <!-- Shadow -->
+  <ellipse cx="72" cy="293" rx="40" ry="6" fill="rgba(0,0,0,0.15)"/>
+  <!-- Spray nozzle arm -->
+  <path d="M 72 82 Q 112 82 118 70 Q 122 60 115 55" stroke="#90a4ae" stroke-width="10" fill="none" stroke-linecap="round"/>
+  <!-- Nozzle tip -->
+  <ellipse cx="115" cy="54" rx="10" ry="7" fill="#78909c"/>
+  <!-- Trigger -->
+  <path d="M 72 100 Q 98 100 102 118 Q 100 130 85 128" stroke="#b0bec5" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <!-- Bottle body -->
+  <path d="M 28 108 L 28 260 Q 28 282 72 282 Q 116 282 116 260 L 116 108 Q 112 92 72 92 Q 32 92 28 108 Z" fill="url(#spBody)" stroke="#ddd" stroke-width="1"/>
+  <!-- Pump neck -->
+  <rect x="56" y="68" width="32" height="28" rx="6" fill="#cfd8dc"/>
+  <!-- Label -->
+  <rect x="34" y="140" width="80" height="100" rx="8" fill="url(#spLabel)"/>
+  <!-- Label text -->
+  <text x="74" y="170" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="900" fill="#fff">RELY ON</text>
+  <text x="74" y="182" text-anchor="middle" font-family="Arial, sans-serif" font-size="6" letter-spacing="1.5" fill="#b2dfdb">ESSENTIALS</text>
+  <line x1="42" y1="187" x2="106" y2="187" stroke="rgba(255,255,255,0.25)" stroke-width="1"/>
+  <text x="74" y="201" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#e0f2f1">All Purpose</text>
+  <text x="74" y="213" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="700" fill="#fff">Cleaner</text>
+  <rect x="50" y="220" width="48" height="14" rx="7" fill="rgba(255,255,255,0.2)"/>
+  <text x="74" y="231" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="700" fill="#fff">500 ml</text>
+  <!-- Highlight -->
+  <path d="M 28 108 L 28 260 Q 30 272 38 279 L 46 108 Z" fill="rgba(255,255,255,0.3)"/>
+</svg>
